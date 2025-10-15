@@ -77,7 +77,6 @@ int main() {
             std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
             choice = 0; // Invalid choice
         }
-
         switch (choice) {
             case 1: { // Create Account
                 int accNum = 1000 + accounts.size(); // Simple way to generate a new account number
